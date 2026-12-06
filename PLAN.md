@@ -12,6 +12,6 @@ Small steps, one commit each. A step is ticked in the same commit that finishes 
 - [x] 7. Pipeline: plan, then write, review, rewrite per post, with live cost lines
 - [x] 8. Demo mode: canned data in `demo/`, a provider that replays it, `make demo`
 - [x] 9. CLI: flags plus interactive prompts, hidden API key input, rich UI
-- [ ] 10. Tests: demo end to end, export layout, cost math, placeholder resolution
+- [x] 10. Tests: demo end to end, export layout, cost math, placeholder resolution
 - [ ] 11. CI: GitHub Actions runs the tests and the demo
 - [ ] 12. README: pitch, quick start, Mermaid flow, provider setup, cost table, scope
