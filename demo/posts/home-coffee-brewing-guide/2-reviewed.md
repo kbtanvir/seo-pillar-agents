@@ -10,14 +10,14 @@ Weigh your coffee and your water. A steady ratio keeps every cup repeatable, and
 
 ## Match the grind to the method
 
-Coarse grounds suit immersion brewers and finer grounds suit quick methods. If a cup tastes bitter or thin, the grind is the first thing to change, as we explain in our french press guide [[LINK: internal → french-press-grind-size]]. [[KEYWORD: home coffee brewing]]
+Coarse grounds suit immersion brewers and finer grounds suit quick methods. If a cup tastes bitter or thin, the grind is the first thing to change, as we explain in our french press guide [[LINK: internal → french-press-grind-size]].
 
 ## Try a slow, cold method
 
-When you want something smooth that is easy to batch, steep it cold. Our cold brew recipe [[LINK: internal → cold-brew-at-home]] makes a jug that lasts the week. [[KEYWORD: home coffee brewing]]
+When you want something smooth that is easy to batch, steep it cold. Our cold brew recipe [[LINK: internal → cold-brew-at-home]] makes a jug that lasts the week.
 
 [[IMAGE: A glass jug of cold brew poured over ice]]
 
 ## Do not forget the water
 
-Most of your cup is water, so the tap matters more than people expect. Our water guide [[LINK: internal → best-water-for-coffee]] covers what to look for. [[KEYWORD: home coffee brewing]]
+Most of your cup is water, so the tap matters more than people expect. Our water guide [[LINK: internal → best-water-for-coffee]] covers what to look for.

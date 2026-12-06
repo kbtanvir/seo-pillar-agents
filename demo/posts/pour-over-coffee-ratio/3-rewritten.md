@@ -10,4 +10,4 @@ Scoops vary with roast and grind, but grams do not. A pour over coffee ratio is 
 
 ## Adjust one thing at a time
 
-If the cup is sharp, nudge your pour over coffee ratio toward less water or grind finer. If it tastes heavy, do the opposite. Change one variable per brew, as covered in [our complete brewing guide](pillar-home-coffee-brewing-guide.md).
+If the cup is sharp, use a little less water or grind finer. If it tastes heavy, do the opposite. Change one variable per brew, as covered in [our complete brewing guide](pillar-home-coffee-brewing-guide.md).

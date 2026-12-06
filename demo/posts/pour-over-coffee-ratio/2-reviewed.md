@@ -10,4 +10,4 @@ Scoops vary with roast and grind, but grams do not. Zero the scale, add the coff
 
 ## Adjust one thing at a time
 
-If the cup is sharp, use a little less water or grind finer. If it tastes heavy, do the opposite. Change one variable per brew, as covered in our complete brewing guide [[LINK: internal → home-coffee-brewing-guide]]. [[KEYWORD: pour over coffee ratio]]
+If the cup is sharp, use a little less water or grind finer. If it tastes heavy, do the opposite. Change one variable per brew, as covered in our complete brewing guide [[LINK: internal → home-coffee-brewing-guide]].
