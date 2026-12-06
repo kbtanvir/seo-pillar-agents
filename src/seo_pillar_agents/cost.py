@@ -96,4 +96,6 @@ class CostTracker:
 
 
 def fmt_usd(value: float) -> str:
+    if value == 0:
+        return "$0.00"
     return f"${value:,.4f}" if value < 1 else f"${value:,.2f}"

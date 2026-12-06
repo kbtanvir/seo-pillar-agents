@@ -42,3 +42,7 @@ def test_fmt_usd():
 def test_custom_pricing_table():
     p = Pricing({"openai": {"m": {"input": 1.0, "output": 2.0}}})
     assert p.cost("openai", "m", 1_000_000, 1_000_000) == pytest.approx(3.0)
+
+
+def test_zero_cost_shows_two_decimals():
+    assert fmt_usd(0.0) == "$0.00"
