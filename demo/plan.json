@@ -1,0 +1,39 @@
+{
+  "topics": [
+    {
+      "slug": "home-coffee-brewing-guide",
+      "title": "The Complete Guide to Home Coffee Brewing",
+      "keyword": "home coffee brewing",
+      "summary": "A friendly overview of the four levers of a good cup: ratio, grind, water and method.",
+      "role": "pillar"
+    },
+    {
+      "slug": "pour-over-coffee-ratio",
+      "title": "Pour Over Coffee Ratio: A Simple Starting Point",
+      "keyword": "pour over coffee ratio",
+      "summary": "One reliable starting ratio for pour over, and how to nudge it by taste.",
+      "role": "cluster"
+    },
+    {
+      "slug": "french-press-grind-size",
+      "title": "French Press Grind Size: Get It Right Without Guessing",
+      "keyword": "french press grind size",
+      "summary": "Why coarse works for a press and how to fix muddy or sour cups.",
+      "role": "cluster"
+    },
+    {
+      "slug": "cold-brew-at-home",
+      "title": "Cold Brew at Home: A Low-Effort Weekly Batch",
+      "keyword": "cold brew at home",
+      "summary": "A forgiving recipe for a smooth cold brew concentrate made in a jar.",
+      "role": "cluster"
+    },
+    {
+      "slug": "best-water-for-coffee",
+      "title": "Best Water for Coffee: What to Look For in Your Tap",
+      "keyword": "best water for coffee",
+      "summary": "A plain-language look at water hardness and simple fixes for flat or harsh cups.",
+      "role": "cluster"
+    }
+  ]
+}

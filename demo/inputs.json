@@ -1,0 +1,17 @@
+{
+  "site": "brewlab.example",
+  "provider": "anthropic",
+  "model": "claude-sonnet-5-5",
+  "posts": 5,
+  "post_type": "guide",
+  "competitors": [
+    "https://beanbasics.example",
+    "https://dailygrind.example"
+  ],
+  "keywords": [
+    "home coffee brewing",
+    "pour over",
+    "cold brew"
+  ],
+  "token_scale": 12
+}
