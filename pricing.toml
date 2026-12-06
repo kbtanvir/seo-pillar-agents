@@ -1,0 +1,24 @@
+# Prices in USD per 1,000,000 tokens. Edit freely.
+# These are illustrative list prices: check your provider's pricing page and
+# update the numbers (and the date below) before trusting the cost output.
+
+[meta]
+prices_as_of = "2026-12-06"
+
+[anthropic."claude-sonnet-5-5"]
+input = 3.00
+output = 15.00
+
+[anthropic."claude-haiku-5-5"]
+input = 1.00
+output = 5.00
+
+[openai."gpt-4o-mini"]
+input = 0.15
+output = 0.60
+
+[openai."gpt-4o"]
+input = 2.50
+output = 10.00
+
+# Ollama runs locally: no entry needed, every model costs $0.00.
