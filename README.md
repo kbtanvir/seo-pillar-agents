@@ -2,8 +2,7 @@
 
 A small CLI where three cooperating LLM agents plan and write one SEO pillar post plus its cluster posts, with live token and cost tracking. Python 3.11+, two dependencies, runs offline in demo mode.
 
-<!-- DEMO GIF / ASCIINEMA: record `make demo` and drop the embed here -->
-> *Recording slot: a short terminal capture of `make demo` goes here.*
+![make demo in the terminal](docs/demo.gif)
 
 ## Quick start
 
