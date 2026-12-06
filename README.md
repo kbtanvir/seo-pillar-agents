@@ -2,6 +2,8 @@
 
 A small CLI where three cooperating LLM agents plan and write one SEO pillar post plus its cluster posts, with live token and cost tracking. Python 3.11+, two dependencies, runs offline in demo mode.
 
+A smaller version of a production pipeline, described in the [case study](https://kbtanvir.dev/work/seo-content-pipeline/).
+
 ![make demo in the terminal](docs/demo.gif)
 
 ## Quick start
