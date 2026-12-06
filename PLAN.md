@@ -14,4 +14,4 @@ Small steps, one commit each. A step is ticked in the same commit that finishes 
 - [x] 9. CLI: flags plus interactive prompts, hidden API key input, rich UI
 - [x] 10. Tests: demo end to end, export layout, cost math, placeholder resolution
 - [x] 11. CI: GitHub Actions runs the tests and the demo
-- [ ] 12. README: pitch, quick start, Mermaid flow, provider setup, cost table, scope
+- [x] 12. README: pitch, quick start, Mermaid flow, provider setup, cost table, scope
