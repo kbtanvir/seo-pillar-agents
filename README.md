@@ -13,7 +13,7 @@ cd seo-pillar-agents
 make demo
 ```
 
-`make demo` runs the **whole flow** on canned data for a fictional coffee blog (`brewlab.example`). No API key, no network. The output is labelled `DEMO (no API calls)`, uses the same steps and progress lines as a real run, and writes the same export folder:
+`make demo` asks the same questions as a real run (site, provider, model, competitors, keywords; press Enter to accept the defaults), then runs the **whole flow** on canned data for a fictional coffee blog. No API key, no network. The provider and model you pick set the prices in the cost table; the post content is always the canned coffee-brewing set (5 guide posts). The output is labelled `DEMO (no API calls)`, uses the same steps and progress lines as a real run, and writes the same export folder:
 
 ```
 export/brewlab-example/
@@ -66,12 +66,13 @@ The writer is one agent that runs twice, so the three agents are planner, writer
 
 ## Providers
 
-One small interface (`Provider.complete`), three implementations over plain HTTP:
+One small interface (`Provider.complete`), four implementations over plain HTTP (DeepSeek reuses the OpenAI-compatible one):
 
 | Provider | Default model | Key |
 |---|---|---|
-| `anthropic` | `claude-sonnet-5-5` | `ANTHROPIC_API_KEY` |
+| `deepseek` | `deepseek-chat` | `DEEPSEEK_API_KEY` |
 | `openai` | `gpt-4o-mini` | `OPENAI_API_KEY` |
+| `anthropic` | `claude-sonnet-5-5` | `ANTHROPIC_API_KEY` |
 | `ollama` | `llama3.1` | none (local, `ollama serve` on port 11434) |
 
 The key comes from the environment variable if set, otherwise a hidden prompt. It is never printed, logged or written to disk (a test checks this). Override the model with `--model`.
@@ -115,7 +116,7 @@ src/seo_pillar_agents/
 ├── cost.py           pricing table and tracker
 ├── export.py         posts, plan.json, run-report.md
 ├── ui.py             rich terminal output
-└── providers/        anthropic, openai, ollama, demo
+└── providers/        deepseek, openai, anthropic, ollama, demo
 demo/                 canned data for the fictional site
 pricing.toml          editable prices
 ```

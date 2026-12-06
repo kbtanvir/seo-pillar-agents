@@ -83,3 +83,11 @@ def test_api_key_never_reaches_output_or_disk(export_root, capsys, monkeypatch):
     for path in export_root.rglob("*"):
         if path.is_file():
             assert secret not in path.read_text()
+
+
+def test_demo_honours_site_and_provider_flags(export_root, capsys):
+    code = main(["--demo", "--fast", "--out", str(export_root), "--site", "https://shop.example/",
+                 "--provider", "deepseek", "--model", "deepseek-chat"])
+    out = capsys.readouterr().out
+    assert code == 0 and "deepseek/deepseek-chat" in out and "DEMO (no API calls)" in out
+    assert (export_root / "shop-example" / "plan.json").exists()

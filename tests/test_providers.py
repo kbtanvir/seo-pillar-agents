@@ -39,3 +39,15 @@ def test_paid_providers_require_a_key():
     for name in ("anthropic", "openai"):
         with pytest.raises(ProviderError):
             make_provider(name, None, None)
+
+
+def test_deepseek_uses_openai_compatible_api(monkeypatch):
+    seen = {}
+
+    def fake(url, headers, payload, **kw):
+        seen.update(url=url, model=payload["model"])
+        return {"choices": [{"message": {"content": "ds"}}], "usage": {"prompt_tokens": 1, "completion_tokens": 2}}
+
+    monkeypatch.setattr(openai, "post_json", fake)
+    c = make_provider("deepseek", None, "k").complete(system="s", prompt="p", agent="write", post="x")
+    assert c.text == "ds" and "deepseek" in seen["url"] and seen["model"] == "deepseek-chat"

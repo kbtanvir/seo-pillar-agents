@@ -1,17 +1,19 @@
 from __future__ import annotations
 
 from .anthropic import AnthropicProvider
+from .deepseek import DeepSeekProvider
 from .base import Completion, Provider, ProviderError
 from .ollama import OllamaProvider
 from .openai import OpenAIProvider
 
-PROVIDERS = ("anthropic", "openai", "ollama")
+PROVIDERS = ("deepseek", "openai", "anthropic", "ollama")
 DEFAULT_MODELS = {
+    "deepseek": DeepSeekProvider.default_model,
     "anthropic": AnthropicProvider.default_model,
     "openai": OpenAIProvider.default_model,
     "ollama": OllamaProvider.default_model,
 }
-KEY_ENV_VARS = {"anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY"}
+KEY_ENV_VARS = {"deepseek": "DEEPSEEK_API_KEY", "anthropic": "ANTHROPIC_API_KEY", "openai": "OPENAI_API_KEY"}
 
 
 def make_provider(name: str, model: str | None, api_key: str | None) -> Provider:
@@ -23,6 +25,8 @@ def make_provider(name: str, model: str | None, api_key: str | None) -> Provider
         return AnthropicProvider(api_key, model)
     if name == "openai":
         return OpenAIProvider(api_key, model)
+    if name == "deepseek":
+        return DeepSeekProvider(api_key, model)
     raise ProviderError(f"unknown provider: {name}")
 
 

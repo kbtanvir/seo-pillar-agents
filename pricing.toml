@@ -21,4 +21,12 @@ output = 0.60
 input = 2.50
 output = 10.00
 
+[deepseek."deepseek-chat"]
+input = 0.28
+output = 0.42
+
+[deepseek."deepseek-reasoner"]
+input = 0.55
+output = 2.19
+
 # Ollama runs locally: no entry needed, every model costs $0.00.
